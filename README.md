@@ -11,10 +11,14 @@ page, no build step, no framework — just HTML, CSS, and vanilla JS.
 - **Skills** — backend, databases, DevOps/sysadmin, self-hosted services
 - **Infrastructure** — the homelab: Docker stack, Jellyfin + distributed
   encoding pipeline, Open WebUI, Planka, Dnsmasq, Nginx
-- **Projects** — work and government-facing projects
+- **Projects** — work and government-facing projects (license PDF module,
+  reporting system, short-number registry, elevator-maintenance ERP)
 - **Open Source** — repos on [GitHub](https://github.com/Burhanaddinzm),
   pulled in with descriptions and tags
-- **Experience** — roles, in reverse-chronological order
+- **Experience** — VERTUS Engineering, Ministry of Digital Development and
+  Transport, Pentakod — reverse-chronological
+- **Education** — MA Computer Science (Vizja University), BSc Process
+  Automation Engineering
 - **Off the Clock** — a film-strip photo gallery with a click-to-open
   lightbox (keyboard nav, prev/next, captions)
 - **Terminal** — a small shell emulator over a mock filesystem of the
